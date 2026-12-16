@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Geospace Instrument Services | GNSS, Survey & Laser Solutions</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Geospace Instrument Services | GNSS, Survey &amp; Laser Solutions</title>
     <meta name="description" content="Geospace Instrument Services offers GNSS, surveying equipment, UAV mapping, SLAM laser scanning, GPR, calibration, and geospatial solutions.">
-    <meta name="keywords" content="geospace instrument services, surveying solutions, GNSS solutions provider, geospatial equipment supplier, land survey tools, construction survey, engineering survey, GIS mapping, drone mapping services, laser scanning solutions" />
+    <meta name="keywords" content="geospace instrument services, surveying solutions, GNSS solutions provider, geospatial equipment supplier, land survey tools, construction survey, engineering survey, GIS mapping, drone mapping services, laser scanning solutions">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
 
     <style>
       :root {
@@ -40,19 +40,33 @@
         padding: 1rem 0;
       }
 
+      .navbar-brand {
+        min-width: 0;
+        max-width: calc(100% - 4.25rem);
+        gap: .6rem;
+      }
+
       .navbar-brand img {
-        height: 32px;
+        height: 44px;
         width: auto;
-        margin-right: 8px;
+        flex: 0 0 auto;
       }
 
       .navbar-brand span {
-        font-family: 'Playfair Display', serif;
+        font-family: 'Inter', sans-serif;
         font-weight: 700;
-        font-size: 1.1rem;
-        color: var(--red);
-        letter-spacing: -.01em;
+        font-size: clamp(.875rem, 1.45vw, 1.05rem);
+        line-height: 1.2;
+        color: #000;
+        letter-spacing: .025em;
+        white-space: normal;
       }
+
+      @media (min-width: 992px) {
+        .navbar-brand span { white-space: nowrap; }
+      }
+
+      .navbar .navbar-toggler { flex-shrink: 0; }
 
       .navbar-nav .nav-link {
         font-size: .875rem;
@@ -385,7 +399,77 @@
         .hero { padding: 3.5rem 1rem 3rem; }
         .section { padding: 3rem 1rem; }
       }
-    </style>
+
+      /* Catalog additions */
+      .catalog-card .pcard-title { font-size: 1rem; }
+      .catalog-card .pcard-desc { font-size: .875rem; }
+      .catalog-specs { padding-left: 1.15rem; margin-top: .5rem; }
+      .catalog-note { color: var(--muted); font-size: .875rem; margin-top: 1rem; }
+      .catalog-note a { color: var(--red); text-decoration: underline; text-underline-offset: .15em; }
+
+      /* Product enquiries and catalog */
+      .catalog-download { margin-top: .75rem; }
+      .product-enquiry {
+        display: inline-flex;
+        align-items: center;
+        min-height: 42px;
+        align-self: flex-start;
+        margin-top: auto;
+        font-size: .875rem;
+        font-weight: 600;
+        color: #0e573d;
+        background: #eef8f3;
+        border: 1px solid #b6d8c8;
+        border-radius: .35rem;
+        padding: .35rem .7rem;
+        text-decoration: none;
+      }
+      .pcard { display: flex; flex-direction: column; }
+      .pcard-body { flex: 1; display: flex; flex-direction: column; }
+      .pcard .pcard-desc:last-of-type { margin-bottom: .85rem; }
+      .product-enquiry:hover { background: #dbeee5; color: #0e573d; }
+      .product-enquiry:focus-visible,
+      .catalog-download a:focus-visible { outline: 2px solid #0e573d; outline-offset: 3px; }
+      .contact-email { display: inline-block; margin-top: .35rem; color: var(--red); }
+      @media (max-width: 767.98px) {
+        .product-tabs-wrap { overflow: visible; }
+        #productTabs {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: .35rem;
+          min-width: 0;
+          white-space: normal;
+          border: 0;
+        }
+        #productTabs .nav-link {
+          width: 100%;
+          height: 100%;
+          min-height: 44px;
+          border: 1px solid var(--border);
+          border-radius: .3rem;
+          padding: .45rem .55rem;
+          background: var(--white);
+          overflow-wrap: anywhere;
+        }
+        #productTabs .nav-link.active { border-color: var(--red); }
+      }
+    
+      .catalog-download .btn-outline-dark-sm { color: #98171c; border-color: #98171c; background: #fff; }
+      .catalog-download .btn-outline-dark-sm:hover { color: #fff; background: #98171c; }
+      .pcard-type {
+        display: flex;
+        flex-direction: column;
+        gap: .45rem;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        background: #f8f6f4;
+        color: #1e1e1e;
+      }
+      .pcard-type span { color: var(--red); font-weight: 700; font-size: .75rem; letter-spacing: .055em; }
+      .pcard-type strong { font-size: 1.4rem; line-height: 1.2; }
+      .manufacturer-info { color: #514b48; font-size: .875rem; margin-bottom: .7rem; align-self: flex-start; }
+</style>
   </head>
   <body>
 
@@ -393,8 +477,8 @@
     <nav class="navbar navbar-expand-lg sticky-top">
       <div class="container">
         <a class="navbar-brand d-flex align-items-center" href="#">
-          <img src="https://iili.io/frNQBLu.png" alt="Geospace Logo">
-          <span>Geospace</span>
+          <img src="assets/geospace-logo.png" width="514" height="486" alt="">
+          <span>GEOSPACE INSTRUMENT SERVICES</span>
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
           <span class="navbar-toggler-icon"></span>
@@ -418,7 +502,7 @@
     <section class="hero">
       <div class="container">
         <h1>Geospace Instrument Services</h1>
-        <p>Precision survey instruments & GNSS solutions for professionals who demand accuracy.</p>
+        <p>Precision survey instruments &amp; GNSS solutions for professionals who demand accuracy.</p>
         <div class="hero-actions">
           <a href="#products" class="btn-primary-red">View Products</a>
           <a href="#contact" class="btn-outline-dark-sm">Contact Us</a>
@@ -451,33 +535,33 @@
         <div class="section-header">
           <span class="section-tag">Products</span>
           <h2 class="section-title">Our Products</h2>
+          <div class="catalog-download">
+            <a class="btn-outline-dark-sm" href="assets/geospace-product-catalog-2027.pdf" download="Geospace Geomatics Product Catalog 2027.pdf">Download 2027 Catalog (PDF)</a>
+          </div>
         </div>
 
         <div class="product-tabs-wrap">
           <ul class="nav nav-tabs" id="productTabs" role="tablist">
             <li class="nav-item" role="presentation">
-              <button class="nav-link active" id="all-tab" data-bs-toggle="tab" data-bs-target="#tab-all" type="button" role="tab">All</button>
+              <button class="nav-link active" id="gnss-tab" data-bs-toggle="tab" data-bs-target="#tab-gnss" type="button" role="tab" aria-selected="true" aria-controls="tab-gnss" tabindex="0">GNSS Receiver</button>
             </li>
             <li class="nav-item" role="presentation">
-              <button class="nav-link" id="gnss-tab" data-bs-toggle="tab" data-bs-target="#tab-gnss" type="button" role="tab">GNSS Receiver</button>
+              <button class="nav-link" id="handheld-tab" data-bs-toggle="tab" data-bs-target="#tab-handheld" type="button" role="tab" aria-selected="false" aria-controls="tab-handheld" tabindex="-1">Handheld GNSS</button>
             </li>
             <li class="nav-item" role="presentation">
-              <button class="nav-link" id="handheld-tab" data-bs-toggle="tab" data-bs-target="#tab-handheld" type="button" role="tab">Handheld GNSS</button>
+              <button class="nav-link" id="laserscanning-tab" data-bs-toggle="tab" data-bs-target="#tab-laserscanning" type="button" role="tab" aria-selected="false" aria-controls="tab-laserscanning" tabindex="-1">LiDAR &amp; Laser Scanner</button>
             </li>
             <li class="nav-item" role="presentation">
-              <button class="nav-link" id="laserscanning-tab" data-bs-toggle="tab" data-bs-target="#tab-laserscanning" type="button" role="tab">LiDAR & Laser Scanner</button>
+              <button class="nav-link" id="GPR-tab" data-bs-toggle="tab" data-bs-target="#tab-GPR" type="button" role="tab" aria-selected="false" aria-controls="tab-GPR" tabindex="-1">Ground Penetrating Radar</button>
             </li>
             <li class="nav-item" role="presentation">
-              <button class="nav-link" id="GPR-tab" data-bs-toggle="tab" data-bs-target="#tab-GPR" type="button" role="tab">Ground Penetrating Radar</button>
+              <button class="nav-link" id="totalstation-tab" data-bs-toggle="tab" data-bs-target="#tab-totalstation" type="button" role="tab" aria-selected="false" aria-controls="tab-totalstation" tabindex="-1">Total Station</button>
             </li>
             <li class="nav-item" role="presentation">
-              <button class="nav-link" id="totalstation-tab" data-bs-toggle="tab" data-bs-target="#tab-totalstation" type="button" role="tab">Total Station</button>
+              <button class="nav-link" id="autolevel-tab" data-bs-toggle="tab" data-bs-target="#tab-autolevel" type="button" role="tab" aria-selected="false" aria-controls="tab-autolevel" tabindex="-1">Auto Level</button>
             </li>
             <li class="nav-item" role="presentation">
-              <button class="nav-link" id="autolevel-tab" data-bs-toggle="tab" data-bs-target="#tab-autolevel" type="button" role="tab">Auto Level</button>
-            </li>
-            <li class="nav-item" role="presentation">
-              <button class="nav-link" id="hydrography-tab" data-bs-toggle="tab" data-bs-target="#tab-hydrography" type="button" role="tab">Hydrography</button>
+              <button class="nav-link" id="hydrography-tab" data-bs-toggle="tab" data-bs-target="#tab-hydrography" type="button" role="tab" aria-selected="false" aria-controls="tab-hydrography" tabindex="-1">Hydrography</button>
             </li>
           </ul>
         </div>
@@ -485,159 +569,8 @@
         <div class="tab-content" id="productTabsContent">
 
           <!-- TAB: ALL -->
-          <div class="tab-pane fade show active" id="tab-all" role="tabpanel">
-            <div class="row g-3">
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/FmbMvwB.png" class="pcard-img" alt="N2 Palm GNSS Receiver">
-                  <div class="pcard-body">
-                    <div class="pcard-title">N2 Palm GNSS Receiver</div>
-                    <ul class="pcard-desc">
-                      <li>1590 channels; 50+ satellites</li>
-                      <li>GPS, BDS-2/3, GLONASS, Galileo, QZSS, IRNSS, SBAS</li>
-                      <li>UHF up to 15 km • Tilt 120° (≈2.5 cm)</li>
-                      <li>20+ hrs • 10,000 mAh • IP67</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/FmbO57e.md.png" class="pcard-img" alt="Jupiter Laser RTK">
-                  <div class="pcard-body">
-                    <div class="pcard-title">Jupiter Laser RTK</div>
-                    <ul class="pcard-desc">
-                      <li>Laser + dual camera stakeout</li>
-                      <li>1668 channels • all constellations</li>
-                      <li>Auto‑IMU tilt 120° • OLED status</li>
-                      <li>Super datalink up to 15 km</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/FmbU3rl.md.png" class="pcard-img" alt="R60 Data Collector">
-                  <div class="pcard-body">
-                    <div class="pcard-title">R60 Android Data Collector</div>
-                    <ul class="pcard-desc">
-                      <li>Android 12 • 5.5″ FHD display</li>
-                      <li>Physical QWERTY keyboard</li>
-                      <li>9000 mAh • 4G/Wi‑Fi/BT/NFC</li>
-                      <li>IP67 rugged</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/FmbQBp4.md.png" class="pcard-img" alt="P8H Handheld">
-                  <div class="pcard-body">
-                    <div class="pcard-title">P8H Handheld</div>
-                    <p class="pcard-desc">8″ sunlight‑readable • Android 12 (GMS) • Integrated GNSS • 4G/Wi‑Fi/BT 5.1 • IP67.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/FmbpLtj.md.png" class="pcard-img" alt="P8 Handheld">
-                  <div class="pcard-body">
-                    <div class="pcard-title">P8 Handheld</div>
-                    <p class="pcard-desc">8″ sunlight‑readable • Android 12 (GMS) • Optional high‑precision GNSS • 4G/Wi‑Fi/BT 5.1 • IP67.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/FmbtkrX.png" class="pcard-img" alt="P6H Handheld">
-                  <div class="pcard-body">
-                    <div class="pcard-title">P6H Handheld</div>
-                    <p class="pcard-desc">6″ sunlight‑readable • Android 11 (GMS) • SinoGNSS K8 • RTK‑cm/PPP‑dm • 4G/Wi‑Fi/BT 5.0 • IP67.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/FmmqRpV.md.png" class="pcard-img" alt="P6 Handheld">
-                  <div class="pcard-body">
-                    <div class="pcard-title">P6 Handheld</div>
-                    <p class="pcard-desc">6″ sunlight‑readable HD • Android 11 (GMS) • 4G/Wi‑Fi/BT 5.0 • IP67 • 1.2 m drop.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/Fmb6H92.md.png" class="pcard-img" alt="P300 GNSS Tablet">
-                  <div class="pcard-body">
-                    <div class="pcard-title">P300 GNSS Tablet</div>
-                    <ul class="pcard-desc">
-                      <li>Built‑in pro GNSS • full constellations</li>
-                      <li>QUANTUM™ III enhanced heading</li>
-                      <li>8″ / 10.1″ HD touchscreen • Android</li>
-                      <li>4G LTE • Wi‑Fi • BT 5.0 • Cameras</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/frO1pRt.webp" class="pcard-img" alt="LiAir H600">
-                  <div class="pcard-body">
-                    <div class="pcard-title">LiAir H600</div>
-                    <p class="pcard-desc">Medium-range LiDAR • 1.3 kg • 750 m range • 550 kHz scan • ±5 cm accuracy • 26 MP camera • IP64 • DJI compatible.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/frOE9bn.png" class="pcard-img" alt="LiAir H800">
-                  <div class="pcard-body">
-                    <div class="pcard-title">LiAir H800</div>
-                    <p class="pcard-desc">Medium-to-long-range LiDAR • 2.25 kg • up to 1000 m range • ±5 cm vertical accuracy • 100–2000 kHz scan • 26 MP camera • GNSS/IMU • Wi-Fi.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/frO1mJI.webp" class="pcard-img" alt="LiGrip O2 Lite">
-                  <div class="pcard-body">
-                    <div class="pcard-title">LiGrip O2 Lite</div>
-                    <p class="pcard-desc">&lt;3 cm accuracy • 1.3 kg • 360° LiDAR • 70 m range • 200k pts/s • 4 cameras • 512 GB SSD • IP64.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/frkGgne.jpg" class="pcard-img" alt="PinPointR">
-                  <div class="pcard-body">
-                    <div class="pcard-title">PinPointR GPR Utility Locator</div>
-                    <p class="pcard-desc">Dual‑channel GPR • 400/800 MHz • RTS real‑time sampling • >800 scans/sec • 130 km/h • IP65 • CE/FCC/IC approved.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/frkGSt9.jpg" class="pcard-img" alt="Raptor 3D GPR Array">
-                  <div class="pcard-body">
-                    <div class="pcard-title">Raptor 3D GPR Array</div>
-                    <p class="pcard-desc">High‑speed 3D GPR array • RTS technology • 450 MHz & 800 MHz • >130 km/h @ 5 cm interval • IP65 rugged.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/frkGicx.jpg" class="pcard-img" alt="CrossOver Series GPR">
-                  <div class="pcard-body">
-                    <div class="pcard-title">CrossOver Series GPR</div>
-                    <p class="pcard-desc">General‑purpose dual‑channel GPR • RTS • 70/300–400/800 MHz dual‑freq antennas • Android control • IP65 rugged.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
           <!-- TAB: GNSS RECEIVER -->
-          <div class="tab-pane fade" id="tab-gnss" role="tabpanel">
+          <div class="tab-pane fade show active" id="tab-gnss" role="tabpanel" aria-labelledby="gnss-tab">
             <div class="row g-3">
               <div class="col-md-6 col-lg-4">
                 <div class="pcard">
@@ -645,6 +578,7 @@
                   <div class="pcard-body">
                     <div class="pcard-title">N2 Palm GNSS Receiver</div>
                     <p class="pcard-desc">1590 channels • Multi‑constellation • 15 km UHF • 120° tilt • 20+ hrs • IP67.</p>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20N2%20Palm%20GNSS%20Receiver%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about N2 Palm GNSS Receiver">Enquire on WhatsApp</a>
                   </div>
                 </div>
               </div>
@@ -654,48 +588,63 @@
                   <div class="pcard-body">
                     <div class="pcard-title">Jupiter Laser RTK</div>
                     <p class="pcard-desc">Laser + dual camera • 1668 channels • Auto‑IMU 120° • 15 km SNLonglink • OLED display.</p>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20Jupiter%20Laser%20RTK%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about Jupiter Laser RTK">Enquire on WhatsApp</a>
                   </div>
                 </div>
               </div>
-            </div>
+            <div class="col-sm-6 col-lg-4">
+      <article class="pcard catalog-card">
+        <img class="pcard-img" src="assets/products/precise-base2.webp" alt="PRECISE BASE2" loading="lazy" decoding="async">
+        <div class="pcard-body">
+          <h3 class="pcard-title">PRECISE BASE2</h3>
+          <p class="pcard-desc">Portable GNSS base station for broadcasting RTK corrections to compatible rovers.</p>
+          <ul class="pcard-desc catalog-specs"><li>Built-in 5 W UHF radio</li><li>Integrated GNSS antenna and battery</li></ul>
+          <a class="manufacturer-info" href="https://www.precise-geo.com/products/base2/" target="_blank" rel="noopener noreferrer">Manufacturer specifications</a>
+          <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20PRECISE%20BASE2%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about PRECISE BASE2">Enquire on WhatsApp</a>
+        </div>
+      </article></div><div class="col-sm-6 col-lg-4">
+      <article class="pcard catalog-card">
+        <img class="pcard-img" src="assets/products/precise-x7.webp" alt="PRECISE X7" loading="lazy" decoding="async">
+        <div class="pcard-body">
+          <h3 class="pcard-title">PRECISE X7</h3>
+          <p class="pcard-desc">GNSS rover for survey and stakeout, including points a pole cannot reach directly.</p>
+          <ul class="pcard-desc catalog-specs"><li>Laser offset measurement</li><li>IMU tilt compensation and AR stakeout</li></ul>
+          <a class="manufacturer-info" href="https://www.precise-geo.com/products/x7/" target="_blank" rel="noopener noreferrer">Manufacturer specifications</a>
+          <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20PRECISE%20X7%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about PRECISE X7">Enquire on WhatsApp</a>
+        </div>
+      </article></div><div class="col-sm-6 col-lg-4">
+      <article class="pcard catalog-card">
+        <img class="pcard-img" src="assets/products/precise-x.webp" alt="PRECISE X" loading="lazy" decoding="async">
+        <div class="pcard-body">
+          <h3 class="pcard-title">PRECISE X</h3>
+          <p class="pcard-desc">GNSS RTK receiver with camera-guided stakeout for general field surveying.</p>
+          <ul class="pcard-desc catalog-specs"><li>AR stakeout</li><li>IMU tilt compensation</li><li>Built-in 2 W UHF radio</li></ul>
+          <a class="manufacturer-info" href="https://www.precise-geo.com/products/x/" target="_blank" rel="noopener noreferrer">Manufacturer specifications</a>
+          <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20PRECISE%20X%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about PRECISE X">Enquire on WhatsApp</a>
+        </div>
+      </article></div><div class="col-sm-6 col-lg-4">
+      <article class="pcard catalog-card">
+        <img class="pcard-img" src="assets/products/precise-x7-lite.webp" alt="PRECISE X7 Lite" loading="lazy" decoding="async">
+        <div class="pcard-body">
+          <h3 class="pcard-title">PRECISE X7 Lite</h3>
+          <p class="pcard-desc">GNSS RTK receiver for routine survey, tilt measurement and stakeout.</p>
+          <ul class="pcard-desc catalog-specs"><li>1,408 GNSS channels</li><li>IMU tilt compensation up to ±60°</li><li>Network rover, radio rover or local base</li></ul>
+          <a class="manufacturer-info" href="https://www.precise-geo.com/products/x7-lite/" target="_blank" rel="noopener noreferrer">Manufacturer specifications</a>
+          <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20PRECISE%20X7%20Lite%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about PRECISE X7 Lite">Enquire on WhatsApp</a>
+        </div>
+      </article></div></div>
           </div>
 
           <!-- TAB: HANDHELD GNSS -->
-          <div class="tab-pane fade" id="tab-handheld" role="tabpanel">
+          <div class="tab-pane fade" id="tab-handheld" role="tabpanel" aria-labelledby="handheld-tab">
             <div class="row g-3">
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/FmbU3rl.md.png" class="pcard-img" alt="R60 Data Collector">
-                  <div class="pcard-body">
-                    <div class="pcard-title">R60 Android Data Collector</div>
-                    <p class="pcard-desc">Android 12 • 5.5″ FHD • QWERTY • 9000 mAh • 4G/Wi‑Fi/BT/NFC • IP67.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/FmbQBp4.md.png" class="pcard-img" alt="P8H Handheld">
-                  <div class="pcard-body">
-                    <div class="pcard-title">P8H Handheld</div>
-                    <p class="pcard-desc">8″ sunlight‑readable • Android 12 (GMS) • Integrated GNSS • 4G/Wi‑Fi/BT 5.1 • IP67.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/FmbpLtj.md.png" class="pcard-img" alt="P8 Handheld">
-                  <div class="pcard-body">
-                    <div class="pcard-title">P8 Handheld</div>
-                    <p class="pcard-desc">8″ sunlight‑readable • Android 12 (GMS) • Optional high‑precision GNSS • 4G/Wi‑Fi/BT 5.1 • IP67.</p>
-                  </div>
-                </div>
-              </div>
               <div class="col-md-6 col-lg-4">
                 <div class="pcard">
                   <img src="https://iili.io/FmbtkrX.png" class="pcard-img" alt="P6H Handheld">
                   <div class="pcard-body">
                     <div class="pcard-title">P6H Handheld</div>
                     <p class="pcard-desc">6″ sunlight‑readable • Android 11 (GMS) • SinoGNSS K8 • RTK‑cm/PPP‑dm • 4G/Wi‑Fi/BT 5.0 • IP67.</p>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20P6H%20Handheld%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about P6H Handheld">Enquire on WhatsApp</a>
                   </div>
                 </div>
               </div>
@@ -705,6 +654,7 @@
                   <div class="pcard-body">
                     <div class="pcard-title">P6 Handheld</div>
                     <p class="pcard-desc">6″ sunlight‑readable HD • Android 11 (GMS) • 4G/Wi‑Fi/BT 5.0 • IP67 • 1.2 m drop.</p>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20P6%20Handheld%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about P6 Handheld">Enquire on WhatsApp</a>
                   </div>
                 </div>
               </div>
@@ -714,14 +664,31 @@
                   <div class="pcard-body">
                     <div class="pcard-title">P300 GNSS Tablet</div>
                     <p class="pcard-desc">In‑cab rugged tablet • Built‑in pro GNSS • QUANTUM™ III • 8″/10.1″ Android • 4G/Wi‑Fi/BT 5.0 • Cameras.</p>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20P300%20GNSS%20Tablet%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about P300 GNSS Tablet">Enquire on WhatsApp</a>
                   </div>
                 </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <article class="pcard catalog-card">
+                  <img class="pcard-img" src="assets/products/precise-pc3.webp" alt="PRECISE PC3 handheld field controller" loading="lazy" decoding="async">
+                  <div class="pcard-body">
+                    <h3 class="pcard-title">PRECISE PC3</h3>
+                    <p class="pcard-desc">Rugged Android field controller with laser- and image-assisted point capture. Pairs with a compatible receiver for centimetre-level RTK work.</p>
+                    <ul class="pcard-desc catalog-specs">
+                      <li>5.45″ touchscreen and physical keypad</li>
+                      <li>IP68 protection and 9,000 mAh battery</li>
+                      <li>Dual-SIM 4G, Wi-Fi and Bluetooth</li>
+                    </ul>
+                    <a class="manufacturer-info" href="https://www.precise-geo.com/products/pc3/" target="_blank" rel="noopener noreferrer">Manufacturer specifications</a>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20PRECISE%20PC3%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about PRECISE PC3">Enquire on WhatsApp</a>
+                  </div>
+                </article>
               </div>
             </div>
           </div>
 
           <!-- TAB: LiDAR & Laser Scanner -->
-          <div class="tab-pane fade" id="tab-laserscanning" role="tabpanel">
+          <div class="tab-pane fade" id="tab-laserscanning" role="tabpanel" aria-labelledby="laserscanning-tab">
             <div class="row g-3">
               <div class="col-md-6 col-lg-4">
                 <div class="pcard">
@@ -729,6 +696,7 @@
                   <div class="pcard-body">
                     <div class="pcard-title">LiAir H600</div>
                     <p class="pcard-desc">Medium-range LiDAR • 1.3 kg • 750 m range • 550 kHz scan • ±5 cm accuracy • 26 MP camera • IP64 • DJI compatible.</p>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20LiAir%20H600%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about LiAir H600">Enquire on WhatsApp</a>
                   </div>
                 </div>
               </div>
@@ -738,6 +706,7 @@
                   <div class="pcard-body">
                     <div class="pcard-title">LiAir H800</div>
                     <p class="pcard-desc">Medium-to-long-range LiDAR • 2.25 kg • up to 1000 m range • ±5 cm vertical accuracy • 100–2000 kHz scan • 26 MP camera • GNSS/IMU • Wi-Fi.</p>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20LiAir%20H800%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about LiAir H800">Enquire on WhatsApp</a>
                   </div>
                 </div>
               </div>
@@ -747,30 +716,89 @@
                   <div class="pcard-body">
                     <div class="pcard-title">LiGrip O2 Lite</div>
                     <p class="pcard-desc">&lt;3 cm accuracy • 1.3 kg • 360° LiDAR • 70 m range • 200k pts/s • 4 cameras • 512 GB SSD • IP64.</p>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20LiGrip%20O2%20Lite%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about LiGrip O2 Lite">Enquire on WhatsApp</a>
                   </div>
                 </div>
               </div>
-            </div>
+            <div class="col-sm-6 col-lg-4">
+    <article class="pcard catalog-card">
+      <img class="pcard-img" src="assets/products/ligrip-o2.webp" alt="LiGrip O2" loading="lazy" decoding="async">
+      <div class="pcard-body">
+        <h3 class="pcard-title">LiGrip O2</h3>
+        <p class="pcard-desc">Flagship handheld scanner for larger sites and demanding capture workflows.</p>
+        <ul class="pcard-desc catalog-specs"><li>Up to 640,000 points/s by sensor</li><li>Up to 300 m by sensor and conditions</li><li>IP64 enclosure</li></ul>
+        <a class="manufacturer-info" href="https://www.greenvalleyintl.com/LiGripO2" target="_blank" rel="noopener noreferrer">Product information</a>
+        <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20LiGrip%20O2%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about LiGrip O2">Enquire on WhatsApp</a>
+      </div>
+    </article>
+    </div><div class="col-sm-6 col-lg-4">
+    <article class="pcard catalog-card">
+      <img class="pcard-img" src="assets/products/ligrip-o2-pro.webp" alt="LiGrip O2 Pro" loading="lazy" decoding="async">
+      <div class="pcard-body">
+        <h3 class="pcard-title">LiGrip O2 Pro</h3>
+        <p class="pcard-desc">Handheld SLAM LiDAR for as-built surveys and high-resolution 3D capture.</p>
+        <ul class="pcard-desc catalog-specs"><li>&lt; 5 mm relative accuracy</li><li>Three 16 MP cameras with 1-inch sensors</li><li>Up to 300 m range; 640,000 points/s</li></ul>
+        <a class="manufacturer-info" href="https://www.greenvalleyintl.com/LiGripO2Pro" target="_blank" rel="noopener noreferrer">Product information</a>
+        <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20LiGrip%20O2%20Pro%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about LiGrip O2 Pro">Enquire on WhatsApp</a>
+      </div>
+    </article>
+    </div><div class="col-sm-6 col-lg-4">
+    <article class="pcard catalog-card">
+      <img class="pcard-img" src="assets/products/liair-xmini.webp" alt="LiAir Xmini" loading="lazy" decoding="async">
+      <div class="pcard-body">
+        <h3 class="pcard-title">LiAir Xmini</h3>
+        <p class="pcard-desc">Lightweight UAV LiDAR system with integrated navigation.</p>
+        <ul class="pcard-desc catalog-specs"><li>405 g payload</li><li>40 m at 10% reflectivity</li></ul>
+        <a class="manufacturer-info" href="https://www.greenvalleyintl.com/LiAirXmini" target="_blank" rel="noopener noreferrer">Product information</a>
+        <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20LiAir%20Xmini%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about LiAir Xmini">Enquire on WhatsApp</a>
+      </div>
+    </article>
+    </div><div class="col-sm-6 col-lg-4">
+    <article class="pcard catalog-card">
+      <img class="pcard-img" src="assets/products/lidar360-mls.webp" alt="LiDAR360 MLS" loading="lazy" decoding="async">
+      <div class="pcard-body">
+        <h3 class="pcard-title">LiDAR360 MLS</h3>
+        <p class="pcard-desc">Office software for processing mobile and handheld point clouds and extracting survey deliverables.</p>
+        <ul class="pcard-desc catalog-specs"><li>SLAM and trajectory workflows</li><li>Feature extraction and vector editing</li><li>Floor plan, façade and BIM modules</li></ul>
+        
+        <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20LiDAR360%20MLS%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about LiDAR360 MLS">Enquire on WhatsApp</a>
+      </div>
+    </article>
+    </div><div class="col-sm-6 col-lg-4">
+    <article class="pcard catalog-card">
+      <div class="pcard-img pcard-type" aria-hidden="true"><span>POINT CLOUD SOFTWARE</span><strong>LiDAR360</strong></div>
+      <div class="pcard-body">
+        <h3 class="pcard-title">LiDAR360</h3>
+        <p class="pcard-desc">Office software for turning LiDAR point clouds into mapping and analysis outputs.</p>
+        <ul class="pcard-desc catalog-specs"><li>Point-cloud editing and classification</li><li>Terrain models, contours and cross-sections</li><li>Forestry tools by module</li></ul>
+        <a class="manufacturer-info" href="https://www.greenvalleyintl.com/LiDAR360" target="_blank" rel="noopener noreferrer">Product information</a>
+        <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20LiDAR360%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about LiDAR360">Enquire on WhatsApp</a>
+      </div>
+    </article>
+    </div><div class="col-sm-6 col-lg-4">
+    <article class="pcard catalog-card">
+      <div class="pcard-img pcard-type" aria-hidden="true"><span>POWER-LINE SOFTWARE</span><strong>LiPowerline</strong></div>
+      <div class="pcard-body">
+        <h3 class="pcard-title">LiPowerline</h3>
+        <p class="pcard-desc">Office software for inspecting overhead power-line corridors in LiDAR data.</p>
+        <ul class="pcard-desc catalog-specs"><li>Point-cloud classification</li><li>Power-line vectorization</li><li>Clearance assessment</li></ul>
+        <a class="manufacturer-info" href="https://www.greenvalleyintl.com/LiPowerline" target="_blank" rel="noopener noreferrer">Product information</a>
+        <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20LiPowerline%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about LiPowerline">Enquire on WhatsApp</a>
+      </div>
+    </article>
+    </div></div>
           </div>
 
           <!-- TAB: GPR -->
-          <div class="tab-pane fade" id="tab-GPR" role="tabpanel">
+          <div class="tab-pane fade" id="tab-GPR" role="tabpanel" aria-labelledby="GPR-tab">
             <div class="row g-3">
               <div class="col-md-6 col-lg-4">
                 <div class="pcard">
                   <img src="https://iili.io/frkGgne.jpg" class="pcard-img" alt="PinPointR">
                   <div class="pcard-body">
                     <div class="pcard-title">PinPointR GPR Utility Locator</div>
-                    <p class="pcard-desc">Dual‑channel GPR • 400/800 MHz • RTS real‑time sampling • >800 scans/sec • 130 km/h survey speed • Internal DGPS + external GPS support • Android UI • 7 hr battery • IP65 • CE/FCC/IC approved.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="pcard">
-                  <img src="https://iili.io/frkGSt9.jpg" class="pcard-img" alt="Raptor 3D GPR Array">
-                  <div class="pcard-body">
-                    <div class="pcard-title">Raptor 3D GPR Array</div>
-                    <p class="pcard-desc">High‑speed 3D GPR array • Real‑Time Sampling (RTS) technology • 450 MHz & 800 MHz antenna options • Survey speeds >130 km/h @ 5 cm interval • Multi‑channel modular array • Vehicle or cart mount • 60 cm scan width • IP65 rugged.</p>
+                    <p class="pcard-desc">Dual‑channel GPR • 400/800 MHz • RTS real‑time sampling • &gt;800 scans/sec • 130 km/h survey speed • Internal DGPS + external GPS support • Android UI • 7 hr battery • IP65 • CE/FCC/IC approved.</p>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20PinPointR%20GPR%20Utility%20Locator%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about PinPointR GPR Utility Locator">Enquire on WhatsApp</a>
                   </div>
                 </div>
               </div>
@@ -779,38 +807,154 @@
                   <img src="https://iili.io/frkGicx.jpg" class="pcard-img" alt="CrossOver Series GPR">
                   <div class="pcard-body">
                     <div class="pcard-title">CrossOver Series GPR</div>
-                    <p class="pcard-desc">General‑purpose dual‑channel GPR • real‑time sampling (RTS) • available in 70/300, 170/600 & 400/800 MHz dual‑frequency antennas • integrated GPS • Android control • wireless data link • >800 scans/sec • IP65 rugged.</p>
+                    <p class="pcard-desc">General‑purpose dual‑channel GPR • real‑time sampling (RTS) • available in 70/300, 170/600 &amp; 400/800 MHz dual‑frequency antennas • integrated GPS • Android control • wireless data link • &gt;800 scans/sec • IP65 rugged.</p>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20CrossOver%20Series%20GPR%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about CrossOver Series GPR">Enquire on WhatsApp</a>
                   </div>
                 </div>
               </div>
-            </div>
+            <div class="col-sm-6 col-lg-4">
+    <article class="pcard catalog-card">
+      <img class="pcard-img" src="assets/products/pinpointr-3d.webp" alt="PinPointR 3D GPR" loading="lazy" decoding="async">
+      <div class="pcard-body">
+        <h3 class="pcard-title">PinPointR 3D GPR</h3>
+        <p class="pcard-desc">Multi-channel GPR cart for collecting dense utility mapping data.</p>
+        <ul class="pcard-desc catalog-specs"><li>450 MHz, 8 channels</li><li>25.4 kg cart and antenna</li></ul>
+        
+        <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20PinPointR%203D%20GPR%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about PinPointR 3D GPR">Enquire on WhatsApp</a>
+      </div>
+    </article>
+    </div></div>
           </div>
 
           <!-- TAB: Total Station -->
-          <div class="tab-pane fade" id="tab-totalstation" role="tabpanel">
-            <div class="coming-soon">
-              <i class="bi bi-hourglass-split"></i>
-              <h5>Coming Soon</h5>
-              <p>Our Total Station product range is being updated. Check back soon!</p>
-            </div>
+          <div class="tab-pane fade" id="tab-totalstation" role="tabpanel" aria-labelledby="totalstation-tab">
+            <div class="row g-3">
+              <div class="col-sm-6 col-lg-4">
+                <article class="pcard catalog-card">
+                  <img src="assets/products/ruide-rqs.webp" class="pcard-img" alt="RUIDE RQS" loading="lazy" decoding="async">
+                  <div class="pcard-body">
+                    <h3 class="pcard-title">RUIDE RQS</h3>
+                    <p class="pcard-desc">Mechanical total station with dual displays and a quick-measure button.</p>
+                    <ul class="pcard-desc catalog-specs"><li>2″ angular accuracy</li><li>Up to 1,500 m non-prism</li></ul>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20RUIDE%20RQS%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about RUIDE RQS">Enquire on WhatsApp</a>
+                  </div>
+                </article>
+              </div>
+            <div class="col-sm-6 col-lg-4">
+                <article class="pcard catalog-card">
+                  <img src="assets/products/nikon-xs.webp" class="pcard-img" alt="Nikon XS Series" loading="lazy" decoding="async">
+                  <div class="pcard-body">
+                    <h3 class="pcard-title">Nikon XS Series</h3>
+                    <p class="pcard-desc">Mechanical total station with autofocus, dual-face controls and onboard survey software.</p>
+                    <ul class="pcard-desc catalog-specs"><li>1″, 2″, 3″ or 5″ angle options</li><li>Up to 800 m non-prism on a 90% target</li><li>Hot-swappable batteries</li></ul>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20Nikon%20XS%20Series%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about Nikon XS Series">Enquire on WhatsApp</a>
+                  </div>
+                </article>
+              </div>
+              <div class="col-sm-6 col-lg-4">
+                <article class="pcard catalog-card">
+                  <img src="assets/products/nikon-xf.webp" class="pcard-img" alt="Nikon XF / XF HP Series" loading="lazy" decoding="async">
+                  <div class="pcard-body">
+                    <h3 class="pcard-title">Nikon XF / XF HP Series</h3>
+                    <p class="pcard-desc">Mechanical total stations for prism and reflectorless work. XF adds autofocus; XF HP has a narrower measuring beam.</p>
+                    <ul class="pcard-desc catalog-specs"><li>XF: up to 800 m non-prism</li><li>XF HP: up to 500 m non-prism</li><li>Dual colour touchscreens</li></ul>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20Nikon%20XF%20%2F%20XF%20HP%20Series%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about Nikon XF / XF HP Series">Enquire on WhatsApp</a>
+                  </div>
+                </article>
+              </div>
+              <div class="col-sm-6 col-lg-4">
+                <article class="pcard catalog-card">
+                  <img src="assets/products/nikon-n-k.webp" class="pcard-img" alt="Nikon N / K Series" loading="lazy" decoding="async">
+                  <div class="pcard-body">
+                    <h3 class="pcard-title">Nikon N / K Series</h3>
+                    <p class="pcard-desc">Mechanical total stations for routine survey work. Choose N for prism and reflectorless work, or K for prism work.</p>
+                    <ul class="pcard-desc catalog-specs"><li>2″ and 5″ angle options</li><li>N: reflectorless EDM</li><li>USB battery charger</li></ul>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20Nikon%20N%20%2F%20K%20Series%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about Nikon N / K Series">Enquire on WhatsApp</a>
+                  </div>
+                </article>
+              </div>
+              <div class="col-sm-6 col-lg-4">
+                <article class="pcard catalog-card">
+                  <img src="assets/products/topcon-gm-100.webp" class="pcard-img" alt="Topcon GM-100 Series" loading="lazy" decoding="async">
+                  <div class="pcard-body">
+                    <h3 class="pcard-title">Topcon GM-100 Series</h3>
+                    <p class="pcard-desc">Manual total station for general survey and layout.</p>
+                    <ul class="pcard-desc catalog-specs"><li>1″, 2″, 3″ or 5″ angle options</li><li>Up to 1,000 m reflectorless in good conditions</li></ul>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20Topcon%20GM-100%20Series%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about Topcon GM-100 Series">Enquire on WhatsApp</a>
+                  </div>
+                </article>
+              </div>
+              <div class="col-sm-6 col-lg-4">
+                <article class="pcard catalog-card">
+                  <img src="assets/products/topcon-gm-60.webp" class="pcard-img" alt="Topcon GM-60 / CoordyNavi" loading="lazy" decoding="async">
+                  <div class="pcard-body">
+                    <h3 class="pcard-title">Topcon GM-60 / CoordyNavi</h3>
+                    <p class="pcard-desc">Mechanical total station paired with a mobile stakeout workflow.</p>
+                    <ul class="pcard-desc catalog-specs"><li>2″ or 5″ angle options</li><li>Up to 500 m reflectorless</li></ul>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20Topcon%20GM-60%20%2F%20CoordyNavi%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about Topcon GM-60 / CoordyNavi">Enquire on WhatsApp</a>
+                  </div>
+                </article>
+              </div>
+              </div>
+            <p class="catalog-note mb-0">Specifications vary by model, configuration and conditions. <a href="#contact">Contact us for availability and a quote.</a></p>
           </div>
 
           <!-- TAB: Auto Level -->
-          <div class="tab-pane fade" id="tab-autolevel" role="tabpanel">
-            <div class="coming-soon">
-              <i class="bi bi-hourglass-split"></i>
-              <h5>Coming Soon</h5>
-              <p>Our Auto Level product range is being updated. Check back soon!</p>
-            </div>
+          <div class="tab-pane fade" id="tab-autolevel" role="tabpanel" aria-labelledby="autolevel-tab">
+            <div class="row g-3">
+              <div class="col-sm-6 col-lg-4">
+                <article class="pcard catalog-card">
+                  <img src="assets/products/topcon-at-b.webp" class="pcard-img" alt="Topcon AT-B Series" loading="lazy" decoding="async">
+                  <div class="pcard-body">
+                    <h3 class="pcard-title">Topcon AT-B Series</h3>
+                    <p class="pcard-desc">Automatic optical levels for construction and elevation transfer.</p>
+                    <ul class="pcard-desc catalog-specs"><li>AT-B2: 32× | AT-B3A: 28× | AT-B4A: 24×</li><li>IPX6 water protection</li></ul>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20Topcon%20AT-B%20Series%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about Topcon AT-B Series">Enquire on WhatsApp</a>
+                  </div>
+                </article>
+              </div>
+            <div class="col-sm-6 col-lg-4">
+    <article class="pcard catalog-card">
+      <img class="pcard-img" src="assets/products/nikon-ac-2s.webp" alt="Nikon AC-2S" loading="lazy" decoding="async">
+      <div class="pcard-body">
+        <h3 class="pcard-title">Nikon AC-2S</h3>
+        <p class="pcard-desc">Automatic optical level for elevation transfer and construction levelling.</p>
+        <ul class="pcard-desc catalog-specs"><li>24× magnification</li><li>0.75 m minimum focusing distance</li><li>Magnetically damped automatic compensator</li></ul>
+        <a class="manufacturer-info" href="https://optron.com/nikon/automatic-levels/ac-2s/" target="_blank" rel="noopener noreferrer">Product information</a>
+        <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20Nikon%20AC-2S%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about Nikon AC-2S">Enquire on WhatsApp</a>
+      </div>
+    </article>
+    </div></div>
+            <p class="catalog-note mb-0">Specifications vary by model, configuration and conditions. <a href="#contact">Contact us for availability and a quote.</a></p>
           </div>
 
           <!-- TAB: Hydrography -->
-          <div class="tab-pane fade" id="tab-hydrography" role="tabpanel">
-            <div class="coming-soon">
-              <i class="bi bi-hourglass-split"></i>
-              <h5>Coming Soon</h5>
-              <p>Our Hydrography product range is being updated. Check back soon!</p>
+          <div class="tab-pane fade" id="tab-hydrography" role="tabpanel" aria-labelledby="hydrography-tab">
+            <div class="row g-3">
+              <div class="col-sm-6 col-lg-4">
+                <article class="pcard catalog-card">
+                  <img src="assets/products/frankstar-self-contained.webp" class="pcard-img" alt="Frankstar Self-Contained Tide Gauge" loading="lazy" decoding="async">
+                  <div class="pcard-body">
+                    <h3 class="pcard-title">Frankstar Self-Contained Tide Gauge</h3>
+                    <p class="pcard-desc">Compact pressure-based logger for water level and temperature observations.</p>
+                    <ul class="pcard-desc catalog-specs"><li>320 g including battery</li><li>Depth options from 20 to 300 m</li><li>Scheduled or continuous recording</li></ul>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20Frankstar%20Self-Contained%20Tide%20Gauge%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about Frankstar Self-Contained Tide Gauge">Enquire on WhatsApp</a>
+                  </div>
+                </article>
+              </div>
+              <div class="col-sm-6 col-lg-4">
+                <article class="pcard catalog-card">
+                  <img src="assets/products/frankstar-automatic-station.webp" class="pcard-img" alt="Frankstar Automatic Tide Gauge Station" loading="lazy" decoding="async">
+                  <div class="pcard-body">
+                    <h3 class="pcard-title">Frankstar Automatic Tide Gauge Station</h3>
+                    <p class="pcard-desc">Fixed station for unattended water level and temperature monitoring.</p>
+                    <ul class="pcard-desc catalog-specs"><li>Integrated pressure and temperature sensor</li><li>On-site data logging</li><li>GSM cellular telemetry</li></ul>
+                    <a class="product-enquiry" href="https://wa.me/60166966810?text=Hi%20Geospace%2C%20could%20you%20share%20the%20price%20and%20availability%20for%20the%20Frankstar%20Automatic%20Tide%20Gauge%20Station%3F" target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp about Frankstar Automatic Tide Gauge Station">Enquire on WhatsApp</a>
+                  </div>
+                </article>
+              </div>
             </div>
+            <p class="catalog-note mb-0">Specifications vary by model, configuration and conditions. <a href="#contact">Contact us for availability and a quote.</a></p>
           </div>
 
         </div>
@@ -829,14 +973,14 @@
             <div class="scard">
               <div class="scard-dot"></div>
               <h5>Total Station / Theodolite / Auto Level</h5>
-              <p>Sales, calibration, tripod & prism setup, accuracy checks, and user training.</p>
+              <p>Sales, calibration, tripod &amp; prism setup, accuracy checks, and user training.</p>
             </div>
           </div>
           <div class="col-md-4">
             <div class="scard">
               <div class="scard-dot"></div>
-              <h5>RTK GNSS System & Static Processing</h5>
-              <p>Network/base-rover design, static session planning, Rinex export & processing.</p>
+              <h5>RTK GNSS System &amp; Static Processing</h5>
+              <p>Network/base-rover design, static session planning, Rinex export &amp; processing.</p>
             </div>
           </div>
           <div class="col-md-4">
@@ -850,7 +994,7 @@
             <div class="scard">
               <div class="scard-dot"></div>
               <h5>GPR / EML</h5>
-              <p>Ground Penetrating Radar & Electromagnetic Locating support.</p>
+              <p>Ground Penetrating Radar &amp; Electromagnetic Locating support.</p>
             </div>
           </div>
           <div class="col-md-4">
@@ -898,12 +1042,13 @@
             <span class="section-tag">Contact</span>
             <h2 class="section-title">Get In Touch</h2>
           </div>
-          <p class="text-center mb-4" style="font-size:.9rem; color:var(--muted);">Reach us directly on WhatsApp or by phone.</p>
+          <p class="text-center mb-4" style="font-size:.9rem; color:var(--muted);">Reach us by WhatsApp, phone or email.</p>
           <div class="text-center">
             <a href="https://wa.me/60166966810" target="_blank" class="wa-btn d-inline-flex">
               <i class="bi bi-whatsapp"></i> WhatsApp Us
             </a>
             <div class="contact-phone">016-696-6810</div>
+            <a class="contact-email" href="mailto:admin@geospaceinst.com">admin@geospaceinst.com</a>
           </div>
         </div>
       </div>
